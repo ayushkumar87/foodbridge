@@ -68,20 +68,7 @@ copy .env.example .env
 python waste_risk.py
 ```
 
-## Syllabus coverage
 
-| Topic | Where it appears |
-| --- | --- |
-| MongoDB CRUD | Listing, claim, and profile routes |
-| BSON types | ObjectId, String, Number, Boolean, Date, arrays, embedded documents |
-| Embedding vs referencing | Embedded pickup details and volunteer profile; references for users, listings, and claims |
-| Relationships | One-to-one profile, one-to-many donor listings, and many-to-many claim history |
-| Validation | Mongoose required fields, enums, lengths, min values, and expiry validation |
-| Indexes | Single, compound, and text indexes in `FoodListing` |
-| Query optimization | Pagination/projection and `scripts/show-query-plan.js` using `explain()` |
-| Aggregation | Admin dashboard route with `$match`, `$group`, `$lookup`, `$unwind`, and `$project` |
-| Node.js integration | Express + Mongoose REST API |
-| Python integration | `analytics/waste_risk.py` uses PyMongo to identify urgent listings |
 
 ## talking points
 
