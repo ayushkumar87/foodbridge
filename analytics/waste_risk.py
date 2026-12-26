@@ -1,6 +1,6 @@
 """Small PyMongo analytics example for the FoodBridge coursework project.
 
-It uses a clear rule-based prediction so it is easy to explain in a viva:
+
 short time left + larger quantity + no volunteer claim = higher waste risk.
 """
 
