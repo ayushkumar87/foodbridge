@@ -2,7 +2,7 @@
 
 FoodBridge is a student-level MERN project for **SDG 2 - Zero Hunger**. It helps food donors list safe surplus food and lets volunteers claim it before it expires.
 
-The aim is deliberately practical: it is more complete than a basic CRUD project, but the code stays small enough to explain in a viva.
+The aim is deliberately practical: it is more complete than a basic CRUD project.
 
 ## Features
 
